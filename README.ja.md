@@ -106,6 +106,14 @@ OAuth ログインを完了（同意画面で agent ID を選択）。集約さ�
 }}}
 ```
 
+認証ヘッダー不要の公開 Streamable HTTP サーバー（例：読み取り専用の医療リファレンス・臨床計算ツール [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — 個人を特定できる医療データは送信しないでください）の場合：
+
+```json
+{ "mcpServers": { "health-vietnam": {
+  "serverUrl": "https://healthvietnam.com/mcp"
+}}}
+```
+
 **ローカル（stdio）。** MCP Switch がサーバー上でプロセスを起動し、リモート公開します。例——`npx` で Steam MCP：
 
 ```json

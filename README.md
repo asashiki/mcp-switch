@@ -117,6 +117,14 @@ needs auth. Example — Context7:
 }}}
 ```
 
+For a zero-auth public Streamable HTTP server without headers (e.g. [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) read-only medical reference & clinical calculators — avoid sending identifiable patient data):
+
+```json
+{ "mcpServers": { "health-vietnam": {
+  "serverUrl": "https://healthvietnam.com/mcp"
+}}}
+```
+
 **Local (stdio).** MCP Switch spawns the process on your server and exposes it
 remotely. Example — a Steam MCP via `npx`:
 

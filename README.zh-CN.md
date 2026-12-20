@@ -105,6 +105,14 @@ https://<你的 MCP_PUBLIC_URL>/mcp
 }}}
 ```
 
+如果是无需鉴权 header 的公开 Streamable HTTP 服务器（例如只读医学参考与临床计算器 [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)，请勿发送可识别个人身份的健康数据）：
+
+```json
+{ "mcpServers": { "health-vietnam": {
+  "serverUrl": "https://healthvietnam.com/mcp"
+}}}
+```
+
 **本地（stdio）。** MCP Switch 在你的服务器上拉起进程，再远程暴露它。例——用 `npx` 跑 Steam MCP：
 
 ```json
